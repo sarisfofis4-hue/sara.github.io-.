@@ -1,0 +1,124 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(248, 168, 221);
+}
+
+header {
+    background-color: #d481bf;
+    color: #e28bc1;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+s
+nav a {
+    text-decoration: none;
+    color: rgb(211, 156, 206);
+}
+
+main {
+    padding: 2rem;
+}
+
+/* Sección de contenido principal (dos columnas para resumen y más información) */
+.contenido-principal {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* Estilo de las secciones */
+section {
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(202, 112, 180, 0.1);
+}
+
+/* Sección de galería de imágenes */
+.galeria .imagenes-galeria {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.galeria img {
+    max-width: 200px;s
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Testimonios */
+.testimonios {
+    background-color: #cf73ac;
+}
+
+.testimonio {
+    background-color: #cc75b2;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-left: 5px solid #00796b;
+}
+
+/* Estadísticas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #00796b;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Diseño Responsivo */
+@media (max-width: 768px) {
+    .contenido-principal {
+        flex-direction: column;
+    }
+
+    .galeria .imagenes-galeria {
+        flex-direction: column;
+    }
+}
+img{
+    width: 20%;
+}
